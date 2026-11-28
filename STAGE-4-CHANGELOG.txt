@@ -1,0 +1,49 @@
+PRINTY PENCIL — STAGE 4 PROFESSIONAL ENHANCEMENT LOG
+
+Base:
+- Stage 3 QA build.
+- All existing website pages, 180 printable source images, PDF/PNG downloads, and Coloring Studio content retained.
+
+Implemented:
+1. Performance
+- Added loading="lazy" and decoding="async" to non-critical content images.
+- Main printable artwork is marked eager/high priority to protect the main page content.
+- Existing dimensions retained; added explicit dimensions and lazy decoding to the hidden real-colour reference image in Coloring Studio.
+
+2. Privacy and child safety
+- Rewrote the Privacy Policy to distinguish site behaviour from technical information that a hosting provider may process.
+- Clarified that Coloring Studio artwork stays in the browser and Save downloads to the user's device.
+- Clarified that email and WhatsApp providers process messages sent by parents/guardians/teachers.
+- Added guidance that children should not send personal details or photos and should ask an adult to contact the site.
+- Updated Contact page to make its intended adult audience explicit.
+
+3. Terms of use
+- Clarified free personal, family and non-commercial classroom printing.
+- Clarified that users may share links, not redistribute source files.
+- Added ownership and learning-material accuracy language.
+
+4. Accessibility
+- Added screen-reader instructions and fallback text for the Coloring Studio canvas.
+- Added a visually-hidden helper class.
+- Added keyboard focus trapping in the printable lightbox dialog.
+- Preserved Escape and arrow-key lightbox navigation and focus return.
+
+5. Deployment support
+- Added optional Netlify _headers configuration.
+- Added optional Apache/cPanel .htaccess security and cache headers.
+- Updated sitemap lastmod values to 2026-11-27.
+
+Validation planned/performed:
+- Re-scan all local links and assets.
+- Check HTML title/description/canonical metadata and H1 counts.
+- Validate sitemap XML and structured data JSON.
+- Check JavaScript syntax and CSS parse.
+- Check that every page's content image has alt text.
+- Verify image loading policy: primary printable images eager; supporting thumbnails lazy.
+
+Not verified:
+- Hosting provider-specific behaviour of _headers/.htaccess.
+- Actual HTTPS redirect and response headers on production.
+- Live Core Web Vitals, Google indexing or ranking.
+- Complete interaction testing on physical Android/iOS devices.
+- Legal compliance review for every country in which children may visit.

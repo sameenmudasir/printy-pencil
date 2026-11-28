@@ -1,0 +1,7 @@
+Printy Pencil — Initial Repair Log (superseded by FINAL-REPAIR-REPORT.txt)
+
+The first repair pass:
+- Corrected line-art image paths from assets/c/ to assets/p/.
+- Added missing individual PDF and PNG download files and category PDF bundles.
+- The later final repair pass further improved the Online Coloring Studio, expanded its page list to all 180 pages, and reduced undo/redo history to 3 snapshots per direction.
+See FINAL-REPAIR-REPORT.txt for current verified checks and remaining limitations.

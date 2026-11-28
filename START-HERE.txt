@@ -1,0 +1,39 @@
+PRINTY PENCIL — STAGE 4 START HERE
+
+WHAT THIS PACKAGE IS
+This ZIP contains the complete static website project. A ZIP file is an archive, not a website preview. Extract the whole archive before viewing or uploading it.
+
+ANDROID
+1. Open Files / File Manager > Downloads.
+2. Extract the complete ZIP into a new folder.
+3. Do not move index.html out of the extracted folder.
+4. Opening index.html directly in Chrome may show a limited preview; some browser features can behave differently from a hosted website.
+5. For a reliable preview, upload the complete folder to a private/staging hosting location with HTTPS, or open it through a local web server on a computer.
+
+DESKTOP
+1. Extract the ZIP to a normal folder.
+2. Run the folder through a local static web server.
+3. Open the local server address in Chrome, Firefox or Edge.
+4. Do not upload only index.html. Upload the full folder, including assets, css, js, fonts, and all page directories.
+
+BEFORE PUBLIC LAUNCH
+- Test the site on an actual Android phone and a desktop browser.
+- Test every download, print link, Coloring Studio tool, Save, Undo and Redo.
+- Confirm HTTPS works and the canonical domain redirects consistently.
+- Submit sitemap.xml in Google Search Console after the site is live.
+- Check that the privacy policy matches the actual hosting provider and any third-party services enabled.
+- Keep the original, Stage 1, Stage 2, Stage 3 and Stage 4 ZIP files as separate backups.
+
+STAGE 4 CHANGES
+- Added lazy loading and asynchronous image decoding to non-critical images.
+- Kept main printable artwork eager/high-priority.
+- Improved privacy wording to explain hosting logs, voluntary parent messages and browser-based coloring.
+- Clarified personal and non-commercial classroom permissions in the Terms of Use.
+- Added child-safe contact guidance for parents, guardians and teachers.
+- Added screen-reader instructions for the Coloring Studio canvas.
+- Added keyboard focus trapping to the printable lightbox.
+- Added optional Netlify and Apache security/cache header configuration.
+- Updated sitemap last-modified dates.
+
+IMPORTANT
+Static checks do not prove that every interactive feature works on every phone. Do not treat this package as production-approved until staging browser tests are completed.

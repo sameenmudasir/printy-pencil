@@ -1,0 +1,5 @@
+Printy Pencil — Brand Refresh
+
+The refreshed brand direction uses a book-and-pencil mark, the tagline “Learning through coloring”, a calmer warm-paper / navy / coral / mint / sky palette, and softer card/button styling.
+The footer logo has now been aligned with the header logo across all 206 HTML files.
+This is a design refinement pass, not a claim of completed visual sign-off. Review at mobile and desktop sizes before launch.

@@ -1,0 +1,29 @@
+PRINTY PENCIL — STAGE 4 VALIDATION REPORT
+
+Project inventory:
+- 206 HTML documents in the package (including the custom 404 page).
+- 205 indexable page URLs in sitemap.xml.
+- 180 coloring activities in the Coloring Studio.
+- 14 topic categories.
+
+Validation results:
+- HTML structure: all 206 pages have exactly one H1, one title, one meta description and one canonical URL.
+- Local references: 0 missing local links, images, scripts or stylesheets after resolving root-relative and relative URLs.
+- Image accessibility: 0 img elements missing an alt attribute.
+- Structured data: all embedded JSON-LD blocks parse as valid JSON.
+- Sitemap: valid XML; 205 unique URLs; no duplicate URL entries.
+- CSS: 0 top-level parser errors.
+- JavaScript: node --check passed for color.js, site.js and real.js.
+- Performance markup: 1,260 supporting images use lazy loading; 181 images have high fetch priority for primary content.
+- Privacy, Terms and Contact pages updated with clearer parent/guardian guidance.
+- Stage 4 hosting header configuration files added for compatible Netlify and Apache/cPanel hosting.
+
+Not verified:
+- Actual server response headers (depends on hosting platform).
+- Actual production HTTPS and domain redirects.
+- Live interaction testing on physical mobile devices.
+- Real-world Core Web Vitals and Google indexing.
+- Country-specific legal compliance; have a qualified professional review legal terms if the site is commercial or serves users internationally.
+
+Launch gate:
+Stage 4 is a strengthened development build. Before public launch, deploy to a private staging URL and test the actual website on Android and desktop, including every important download, print and Coloring Studio action.

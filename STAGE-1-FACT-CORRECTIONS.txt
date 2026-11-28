@@ -1,0 +1,465 @@
+PRINTY PENCIL — FACT BOX CORRECTIONS (STAGE 1)
+
+1. ages-6-12/wonders/hanging-gardens-of-babylon/index.html
+BEFORE: The Hanging Gardens of Babylon were famous terraces of green plants and waterfalls.
+AFTER:  Ancient writers described the Hanging Gardens as terraces filled with plants. Historians still debate whether they existed in Babylon or where they were located.
+
+2. ages-6-12/wonders/temple-of-artemis/index.html
+BEFORE: The Temple of Artemis was a giant marble temple with 127 columns.
+AFTER:  The Temple of Artemis at Ephesus was famous for its great size and many columns. An ancient writer reported that it had 127 columns.
+
+3. ages-6-12/wonders/lighthouse-of-alexandria/index.html
+BEFORE: The Lighthouse of Alexandria guided sailors with fire and a giant mirror.
+AFTER:  The Lighthouse of Alexandria guided ships into the harbor. A fire was used at night; ancient accounts mention a mirror, but details are uncertain.
+
+4. ages-6-12/wonders/colossus-of-rhodes/index.html
+BEFORE: The Colossus of Rhodes was a giant bronze statue that stood by a harbor in Greece.
+AFTER:  The Colossus of Rhodes was a bronze statue about 33 metres (108 feet) tall. It was shorter than the Statue of Liberty’s copper figure.
+
+5. ages-6-12/human-body/stomach/index.html
+BEFORE: The stomach mixes and breaks down the food you eat.
+AFTER:  The stomach churns food and mixes it with digestive juices. The partly digested food then moves into the small intestine.
+
+6. ages-6-12/human-body/lungs/index.html
+BEFORE: Your lungs take in oxygen when you breathe.
+AFTER:  The lungs bring oxygen into the blood and remove carbon dioxide when we breathe out.
+
+7. ages-6-12/human-body/ears/index.html
+BEFORE: Your ears help you hear sounds and keep your balance.
+AFTER:  The ears help us hear. Parts of the inner ear also help us keep our balance.
+
+8. ages-6-12/human-body/heart/index.html
+BEFORE: Your heart pumps blood around your whole body.
+AFTER:  The heart is a muscle that pumps blood through the lungs and around the body.
+
+9. ages-6-12/human-body/nose/index.html
+BEFORE: Your nose lets you smell and breathe.
+AFTER:  The nose helps us smell. It also filters, warms, and moistens the air we breathe.
+
+10. ages-6-12/human-body/eyes/index.html
+BEFORE: Your eyes let you see the colors and shapes of the world.
+AFTER:  Light enters the eye and reaches the retina. The retina sends signals to the brain through the optic nerve.
+
+11. ages-6-12/human-body/liver/index.html
+BEFORE: The liver makes bile to help you digest food.
+AFTER:  The liver processes nutrients, helps break down harmful substances, and makes bile to help digest fats.
+
+12. ages-6-12/human-body/brain/index.html
+BEFORE: The brain controls your thoughts, movement and feelings.
+AFTER:  The brain helps control thinking, memory, movement, and many body functions.
+
+13. ages-6-12/human-body/skeleton/index.html
+BEFORE: The skeleton holds your body up and protects your organs.
+AFTER:  Most adults have 206 bones. Calcium-rich foods, vitamin D, and regular physical activity help keep bones healthy.
+
+14. ages-6-12/human-body/kidneys/index.html
+BEFORE: The kidneys clean your blood and make urine.
+AFTER:  The kidneys filter waste and extra water from the blood to make urine. They also help balance salts and fluids.
+
+15. ages-6-12/math/word-problems/index.html
+BEFORE: Read each short story, solve it and color that many stars.
+AFTER:  Read each story, solve the problem, and color the same number of stars. In question 5, count the seats: a bus has 5 rows with 2 seats in each row.
+
+16. scientists/ibn-al-haytham/index.html
+BEFORE: Ibn al-Haytham explained how we see light.
+AFTER:  Ibn al-Haytham studied light and vision. He used the camera obscura to investigate how light travels; he did not invent the camera.
+
+17. scientists/alexander-graham-bell/index.html
+BEFORE: Alexander Graham Bell patented the first telephone.
+AFTER:  Alexander Graham Bell received a key United States patent for the telephone in 1876. Other inventors also worked on early telephone technology.
+
+18. scientists/galileo-galilei/index.html
+BEFORE: Galileo used a telescope to study the Moon and planets.
+AFTER:  Galileo used a telescope to observe the Moon and Jupiter’s four largest moons. His observations helped transform astronomy.
+
+19. scientists/ada-lovelace/index.html
+BEFORE: Ada Lovelace wrote the first computer program.
+AFTER:  Ada Lovelace wrote an algorithm for Charles Babbage’s proposed Analytical Engine. She is often described as the first computer programmer.
+
+20. scientists/marie-curie/index.html
+BEFORE: Marie Curie studied radioactivity and won two Nobel Prizes.
+AFTER:  Marie Curie researched radioactivity and helped discover polonium and radium. She won Nobel Prizes in Physics and Chemistry.
+
+21. scientists/wright-brothers/index.html
+BEFORE: The Wright brothers made the first powered airplane flight.
+AFTER:  In 1903, Orville and Wilbur Wright made the first sustained, controlled flight of a powered, heavier-than-air aircraft.
+
+22. scientists/jabir-ibn-hayyan/index.html
+BEFORE: Jabir ibn Hayyan helped begin modern chemistry.
+AFTER:  Writings attributed to Jabir ibn Hayyan describe early chemical experiments and laboratory methods. Historians debate the authorship of some of these texts.
+
+23. scientists/isaac-newton/index.html
+BEFORE: Isaac Newton explained gravity and built the first working reflecting telescope.
+AFTER:  Isaac Newton described gravity with a mathematical law and built an early successful reflecting telescope.
+
+24. scientists/louis-pasteur/index.html
+BEFORE: Louis Pasteur showed that germs cause disease and made vaccines.
+AFTER:  Louis Pasteur helped establish germ theory, developed vaccines for diseases such as rabies and anthrax, and introduced pasteurization.
+
+25. scientists/albert-einstein/index.html
+BEFORE: Albert Einstein came up with the theory of relativity.
+AFTER:  Albert Einstein developed the theories of special and general relativity, which changed how scientists understand space, time, and gravity.
+
+26. scientists/nikola-tesla/index.html
+BEFORE: Nikola Tesla helped bring electric power to our homes.
+AFTER:  Nikola Tesla made important contributions to alternating-current (AC) electrical systems and developed the Tesla coil.
+
+27. scientists/alexander-fleming/index.html
+BEFORE: Alexander Fleming discovered penicillin.
+AFTER:  Alexander Fleming noticed penicillin’s bacteria-killing effect in 1928. Other scientists later developed it into a widely used medicine.
+
+28. scientists/thomas-edison/index.html
+BEFORE: Thomas Edison improved the light bulb and invented the phonograph.
+AFTER:  Thomas Edison developed a practical, long-lasting electric light bulb and invented the phonograph.
+
+29. scientists/ibn-sina/index.html
+BEFORE: Ibn Sina (Avicenna) wrote a famous book about medicine.
+AFTER:  Ibn Sina, also known as Avicenna, wrote The Canon of Medicine, an influential book used by doctors for centuries.
+
+30. scientists/al-khwarizmi/index.html
+BEFORE: Al-Khwarizmi gave us algebra and the word algorithm.
+AFTER:  Al-Khwarizmi wrote an influential book on algebra. The word “algorithm” comes from a Latin form of his name.
+
+31. scientists/archimedes/index.html
+BEFORE: Archimedes discovered how objects float and sink in water.
+AFTER:  Archimedes explained buoyancy: water pushes upward on objects placed in it. The famous “Eureka!” story is a traditional account.
+
+32. scientists/mary-anning/index.html
+BEFORE: Mary Anning found amazing fossils on the English coast.
+AFTER:  Mary Anning found important fossils of ancient sea reptiles on the coast of England, including ichthyosaurs and plesiosaurs.
+
+33. ages-3-5/transport/helicopter/index.html
+BEFORE: A helicopter flies using spinning blades on top.
+AFTER:  A helicopter flies using rotating blades called rotors. It can take off and land vertically.
+
+34. ages-3-5/transport/hot-air-balloon/index.html
+BEFORE: A hot air balloon floats up when the air inside is warm.
+AFTER:  A hot-air balloon rises because heated air inside the balloon is less dense than the cooler air outside.
+
+35. ages-3-5/transport/oil-tanker/index.html
+BEFORE: An oil tanker carries fuel in a big round tank.
+AFTER:  This picture shows a tanker truck. It carries liquids such as fuel in a large tank.
+
+36. ages-3-5/transport/scooty/index.html
+BEFORE: A scooty is a small, easy scooter for the city.
+AFTER:  A scooter is a small two-wheeled vehicle. Some scooters have an electric motor, while others use an engine.
+
+37. ages-3-5/transport/ambulance/index.html
+BEFORE: An ambulance takes sick people to the hospital fast.
+AFTER:  An ambulance is a vehicle that takes sick or injured people to medical care.
+
+38. ages-3-5/transport/airplane/index.html
+BEFORE: An airplane flies passengers high above the clouds.
+AFTER:  An airplane uses wings and engines to travel through the air. Some airplanes carry passengers, while others carry goods.
+
+39. ages-3-5/abc/letter-f/index.html
+BEFORE: Fish breathe underwater using gills.
+AFTER:  Fish use gills to take oxygen from the water.
+
+40. ages-3-5/abc/letter-a/index.html
+BEFORE: Apples grow on trees and come in red, green and yellow.
+AFTER:  Apples grow on trees. They can be red, green, or yellow.
+
+41. ages-3-5/abc/letter-r/index.html
+BEFORE: A rainbow appears when sun shines through rain.
+AFTER:  A rainbow can appear when sunlight shines through raindrops.
+
+42. ages-3-5/abc/letter-e/index.html
+BEFORE: An elephant uses its long trunk like a hand.
+AFTER:  An elephant uses its trunk to smell, breathe, drink, and pick up food.
+
+43. ages-3-5/abc/letter-s/index.html
+BEFORE: Stars are giant balls of fire very far away.
+AFTER:  Stars are huge, hot balls of glowing gas. Our Sun is the closest star to Earth.
+
+44. ages-3-5/abc/letter-d/index.html
+BEFORE: Dogs wag their tails to show they are happy.
+AFTER:  Dogs wag their tails to communicate. A wag does not always mean a dog is happy, so notice its whole body language.
+
+45. ages-3-5/abc/letter-n/index.html
+BEFORE: Birds build nests to keep their eggs safe.
+AFTER:  Many birds build nests to lay eggs and care for their young.
+
+46. ages-3-5/abc/letter-w/index.html
+BEFORE: A whale is a huge animal that lives in the sea.
+AFTER:  The blue whale is the largest animal known to have lived on Earth.
+
+47. ages-3-5/abc/letter-c/index.html
+BEFORE: Cats can purr when they feel happy and safe.
+AFTER:  Cats purr when they feel relaxed, but they may also purr when they are stressed or unwell.
+
+48. ages-3-5/abc/letter-m/index.html
+BEFORE: The Moon glows at night and changes shape.
+AFTER:  The Moon does not make its own light. We see sunlight reflected from it, and its shape seems to change as it moves around Earth.
+
+49. ages-3-5/abc/letter-q/index.html
+BEFORE: A crown is worn by a queen on special days.
+AFTER:  A crown is a special headpiece worn by some kings and queens at important ceremonies.
+
+50. ages-3-5/abc/letter-p/index.html
+BEFORE: Pizza is round and cut into slices to share.
+AFTER:  Pizza is often cut into slices. The slices can help us learn about parts of a whole.
+
+51. ages-3-5/abc/letter-t/index.html
+BEFORE: Trees give us shade, fruit and fresh air.
+AFTER:  Trees provide shade and homes for wildlife. Many trees also produce fruit and release oxygen.
+
+52. ages-3-5/abc/letter-j/index.html
+BEFORE: Jellyfish float in the sea and have no bones.
+AFTER:  Jellyfish have soft bodies and no bones. Many drift with ocean currents.
+
+53. ages-3-5/abc/letter-b/index.html
+BEFORE: A butterfly starts life as a tiny caterpillar.
+AFTER:  A butterfly begins life as an egg. It then becomes a caterpillar, a chrysalis, and an adult butterfly.
+
+54. ages-3-5/abc/letter-o/index.html
+BEFORE: An orange is a juicy fruit full of vitamin C.
+AFTER:  Oranges are fruits that provide vitamin C, which helps keep our bodies healthy.
+
+55. ages-3-5/abc/letter-h/index.html
+BEFORE: A house keeps us safe, warm and dry.
+AFTER:  A house gives people shelter from weather and a place to live.
+
+56. ages-3-5/birds/peacock/index.html
+BEFORE: A male peacock has a beautiful crest on its head.
+AFTER:  A male peafowl has long, colorful tail feathers called a train. The small crest is the group of feathers on its head.
+
+57. ages-3-5/birds/eagle/index.html
+BEFORE: An eagle has amazing eyesight and builds huge nests.
+AFTER:  Eagles are birds of prey with excellent eyesight. Many build large nests high in trees or on cliffs.
+
+58. ages-3-5/birds/cardinal/index.html
+BEFORE: A male cardinal has bright red feathers and a pointed crest.
+AFTER:  Male Northern Cardinals are bright red, while females are usually brownish with warm reddish tones.
+
+59. ages-3-5/birds/owl/index.html
+BEFORE: An owl hunts at night and can turn its head almost all the way around.
+AFTER:  An owl can turn its head up to about 270 degrees. It cannot turn its head in a full circle.
+
+60. ages-3-5/birds/seagull/index.html
+BEFORE: Seagulls live near the sea and eat fish and crabs.
+AFTER:  Many gulls live near coasts. They eat a varied diet that can include fish, crabs, insects, and scraps of food.
+
+61. ages-3-5/birds/parrot/index.html
+BEFORE: Parrots love to talk and copy sounds.
+AFTER:  Many parrots can copy sounds, and some can imitate human speech. Parrot species have different diets and habitats.
+
+62. ages-3-5/desert-animals/gila-monster/index.html
+BEFORE: A Gila monster is a slow, colorful desert lizard.
+AFTER:  A Gila monster is a slow-moving, venomous lizard that lives in dry parts of the southwestern United States and Mexico.
+
+63. ages-3-5/desert-animals/desert-jackrabbit/index.html
+BEFORE: A jackrabbit has huge ears that help it stay cool.
+AFTER:  A jackrabbit has very large ears that help it release body heat and stay cool.
+
+64. ages-3-5/desert-animals/desert-horned-viper/index.html
+BEFORE: A horned viper hides in the sand with only its eyes showing.
+AFTER:  A horned viper can bury much of its body in sand to hide and wait for prey.
+
+65. ages-3-5/desert-animals/desert-roadrunner/index.html
+BEFORE: A roadrunner is a bird that runs faster than it flies.
+AFTER:  A roadrunner is a bird that can run quickly and can also fly short distances.
+
+66. ages-3-5/desert-animals/fennec-fox/index.html
+BEFORE: A fennec fox has big ears to hear and to stay cool.
+AFTER:  A fennec fox has very large ears that help it hear small animals and release body heat.
+
+67. ages-3-5/desert-animals/desert-scorpion/index.html
+BEFORE: A scorpion has eight legs and a curved tail.
+AFTER:  A scorpion has eight legs and uses the stinger at the end of its tail to defend itself and catch prey.
+
+68. ages-3-5/desert-animals/desert-ostrich/index.html
+BEFORE: An ostrich is the tallest bird and runs very fast.
+AFTER:  The ostrich is the tallest living bird. It cannot fly, but it can run very fast.
+
+69. ages-3-5/desert-animals/meerkat-family/index.html
+BEFORE: Meerkats take turns standing guard for their family.
+AFTER:  Meerkats take turns standing guard and give warning calls when they spot danger.
+
+70. ages-3-5/desert-animals/desert-armadillo/index.html
+BEFORE: An armadillo has a bony shell that protects its body.
+AFTER:  Armadillos have tough, bony armor. Different armadillo species live in different habitats across the Americas.
+
+71. ages-3-5/desert-animals/bactrian-camel/index.html
+BEFORE: A Bactrian camel has two humps and a thick coat.
+AFTER:  A Bactrian camel has two humps and a thick coat that helps it cope with cold desert winters.
+
+72. ages-3-5/desert-animals/desert-cat/index.html
+BEFORE: A desert cat has sandy fur that blends with the dunes.
+AFTER:  A sand-colored coat can help a desert cat blend into its dry, sandy surroundings.
+
+73. ages-3-5/desert-animals/desert-tortoise/index.html
+BEFORE: A tortoise carries its hard shell home on its back.
+AFTER:  A tortoise’s hard shell is part of its skeleton and protects its body.
+
+74. ages-3-5/desert-animals/kangaroo-rat/index.html
+BEFORE: A kangaroo rat hops on its strong back legs.
+AFTER:  A kangaroo rat gets much of the water it needs from seeds and can survive with very little drinking water.
+
+75. ages-3-5/desert-animals/desert-camel/index.html
+BEFORE: A camel can go many days without water.
+AFTER:  A camel stores fat in its hump, not water. Its body is also adapted to conserve water in dry places.
+
+76. ages-3-5/shapes/rectangle/index.html
+BEFORE: A rectangle has two long sides and two short sides.
+AFTER:  A rectangle has four sides and four right angles. Its opposite sides are equal in length.
+
+77. ages-3-5/shapes/star/index.html
+BEFORE: A star shape has five points.
+AFTER:  This star shape has five points. Star shapes can have different numbers of points.
+
+78. ages-3-5/shapes/circle/index.html
+BEFORE: A circle is round with no corners, like a ball.
+AFTER:  A circle is a flat, round shape with no corners, like the face of a clock.
+
+79. ages-3-5/shapes/diamond/index.html
+BEFORE: A diamond shape has four sides and points at the top and bottom.
+AFTER:  A diamond shape, also called a rhombus, has four equal sides.
+
+80. ages-3-5/pets/chinchilla/index.html
+BEFORE: Chinchillas are soft, furry pets that love dust baths.
+AFTER:  Chinchillas come from the Andes Mountains. They take dust baths to help keep their thick fur clean.
+
+81. ages-3-5/pets/rabbit/index.html
+BEFORE: Rabbits hop, love carrots and have very soft fur.
+AFTER:  A rabbit’s main food should be grass hay. Leafy greens can also be part of its diet; carrots should be only an occasional small treat.
+
+82. ages-3-5/pets/budgie/index.html
+BEFORE: Budgies are small, clever parrots that make great pets.
+AFTER:  Budgies are small parrots native to Australia. They are social birds and can learn to copy sounds.
+
+83. ages-3-5/pets/goldfish/index.html
+BEFORE: Goldfish are shiny freshwater pets with a long memory.
+AFTER:  Goldfish can learn routines and remember things for much longer than a few seconds. They need clean water and enough space.
+
+84. ages-3-5/pets/hamster/index.html
+BEFORE: Hamsters store food in their stretchy cheek pouches.
+AFTER:  Many hamsters are most active at night or around dawn and dusk. Their cheek pouches help them carry food.
+
+85. ages-3-5/pets/guinea-pig/index.html
+BEFORE: Guinea pigs are gentle, furry pets that love fresh veggies.
+AFTER:  Guinea pigs need vitamin C in their diet. They can get it from suitable fresh vegetables and special guinea-pig food.
+
+86. ages-3-5/pets/cockatiel/index.html
+BEFORE: Cockatiels are friendly birds with cute crests on their heads.
+AFTER:  Cockatiels are Australian parrots. They have a movable crest of feathers on their heads.
+
+87. ages-3-5/sea-animals/octopus/index.html
+BEFORE: An octopus has eight arms and is very clever.
+AFTER:  An octopus has eight arms lined with suckers. It is an intelligent animal that can solve problems.
+
+88. ages-3-5/sea-animals/starfish/index.html
+BEFORE: A starfish has five arms and no brain.
+AFTER:  Most sea stars have five arms. They do not have a central brain, but they do have a nervous system.
+
+89. ages-3-5/sea-animals/whale/index.html
+BEFORE: A whale is the biggest animal in the sea.
+AFTER:  Blue whales are the largest animals known to have lived on Earth. All whales breathe air with lungs.
+
+90. ages-3-5/sea-animals/sea-turtle/index.html
+BEFORE: Sea turtles swim across whole oceans.
+AFTER:  Some sea turtles travel thousands of kilometres between feeding areas and nesting beaches.
+
+91. ages-3-5/sea-animals/dugong/index.html
+BEFORE: A dugong is a gentle sea animal that eats sea grass.
+AFTER:  A dugong is a marine mammal that eats seagrass in shallow coastal waters.
+
+92. ages-3-5/sea-animals/crab/index.html
+BEFORE: A crab walks sideways on the sand.
+AFTER:  Many crabs walk sideways because of the way their legs are joined to their bodies.
+
+93. ages-3-5/sea-animals/seahorse/index.html
+BEFORE: Dad seahorses carry the babies in a pouch.
+AFTER:  A male seahorse carries the eggs in a special pouch until they hatch.
+
+94. ages-3-5/sea-animals/seashells/index.html
+BEFORE: Seashells are the empty homes of sea animals.
+AFTER:  Many seashells are the hard outer coverings made by mollusks. Empty shells may be left behind when the animal dies or moves on.
+
+95. ages-3-5/sea-animals/lobster/index.html
+BEFORE: A lobster has two strong claws.
+AFTER:  Some lobsters, such as the American lobster, have two large claws. Other lobster species do not have these big claws.
+
+96. ages-3-5/sea-animals/clownfish/index.html
+BEFORE: A clownfish hides safely among sea anemones.
+AFTER:  Clownfish live among sea anemones. A special mucus layer helps protect them from the anemone’s stinging tentacles.
+
+97. ages-3-5/sea-animals/shark/index.html
+BEFORE: A shark has many rows of teeth and swims fast.
+AFTER:  Many sharks have several rows of teeth. When a tooth is lost, another can move forward to replace it.
+
+98. ages-3-5/sea-animals/dolphin/index.html
+BEFORE: Dolphins are smart sea mammals that love to jump and play.
+AFTER:  Dolphins are mammals, not fish. They breathe air through a blowhole on top of the head.
+
+99. ages-3-5/farm-animals/duck/index.html
+BEFORE: Ducks love to swim and have waterproof feathers.
+AFTER:  Ducks have waterproof feathers. They spread oil from a gland near the tail over their feathers while preening.
+
+100. ages-3-5/farm-animals/rooster/index.html
+BEFORE: A rooster wakes up the farm with a loud call.
+AFTER:  A rooster is an adult male chicken. It can crow at dawn and at other times of the day.
+
+101. ages-3-5/farm-animals/cow/index.html
+BEFORE: Cows give us fresh milk.
+AFTER:  Cows produce milk to feed their calves. Dairy farmers collect some of this milk for people.
+
+102. ages-3-5/farm-animals/ox/index.html
+BEFORE: An ox is a strong farm animal that pulls heavy loads.
+AFTER:  An ox is a trained cattle animal used for pulling loads, such as carts or ploughs.
+
+103. ages-3-5/farm-animals/goat/index.html
+BEFORE: Goats are great climbers and have curious eyes.
+AFTER:  Goats are agile climbers. Their eyes have horizontal pupils that help them see around them.
+
+104. ages-3-5/farm-animals/buffalo/index.html
+BEFORE: A buffalo is a strong animal that gives rich milk.
+AFTER:  Water buffalo are strong farm animals. In many places, people raise them for milk and use them to help with farm work.
+
+105. ages-3-5/farm-animals/sheep/index.html
+BEFORE: Sheep grow thick wool that is made into warm clothes.
+AFTER:  Many sheep grow wool that is sheared and used to make clothing and other warm items.
+
+106. ages-3-5/farm-animals/hen/index.html
+BEFORE: A hen lays eggs and looks after her chicks.
+AFTER:  A hen is an adult female chicken. She lays eggs and may care for her chicks.
+
+107. ages-3-5/wild-animals/rhinoceros/index.html
+BEFORE: A rhino has a strong horn on its nose.
+AFTER:  A rhinoceros has one or two horns on its nose, depending on the species.
+
+108. ages-3-5/wild-animals/elephant/index.html
+BEFORE: Elephants are the biggest land animals and never forget a friend.
+AFTER:  African and Asian elephants live in different habitats, including grasslands and forests. Their trunks help them smell, drink, and pick up food.
+
+109. ages-3-5/wild-animals/wolf/index.html
+BEFORE: Wolves live and hunt together in packs.
+AFTER:  Wolves howl to communicate with other wolves. They do not howl because of the Moon.
+
+110. ages-3-5/wild-animals/hippopotamus/index.html
+BEFORE: Hippos spend most of the day cooling off in water.
+AFTER:  Hippos spend much of the day in water to keep cool. They usually come onto land at night to graze on grass.
+
+111. ages-3-5/wild-animals/panda/index.html
+BEFORE: Pandas are bears that eat bamboo almost all day long.
+AFTER:  Giant pandas are bears. They eat mostly bamboo and spend many hours each day feeding.
+
+112. ages-3-5/wild-animals/deer/index.html
+BEFORE: Deer are gentle forest animals that run fast.
+AFTER:  Deer are plant-eating mammals. Many eat leaves, grass, and other plants.
+
+113. ages-3-5/wild-animals/zebra/index.html
+BEFORE: Each zebra has a one-of-a-kind stripe pattern.
+AFTER:  Every zebra has a stripe pattern that is unique, much like a human fingerprint.
+
+114. ages-3-5/wild-animals/black-panther/index.html
+BEFORE: A black panther is a big cat that hunts quietly in forests.
+AFTER:  A black panther is not a separate species. The name usually means a leopard or jaguar with a very dark coat.
+
+115. ages-3-5/wild-animals/lion/index.html
+BEFORE: Lions live in groups called prides on the savanna.
+AFTER:  Lions live in social groups called prides. A male lion often has a mane, but females do not.
+
+116. ages-3-5/wild-animals/monkey/index.html
+BEFORE: Monkeys are clever climbers that swing through trees.
+AFTER:  Monkey diets vary by species. Many eat fruit, leaves, seeds, and insects; bananas are not the main food for every monkey.

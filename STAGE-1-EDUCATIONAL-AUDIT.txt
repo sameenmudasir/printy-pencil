@@ -1,0 +1,49 @@
+PRINTY PENCIL — STAGE 1 EDUCATIONAL CONTENT AUDIT
+
+Project pages reviewed: 180 individual coloring/worksheet pages
+- Age 3–5 and age 6–12 content pages: 163
+- Famous Scientists pages: 17
+
+Visible HTML fact boxes updated: 116
+Printable artwork correction notes added: 24
+Math worksheet artwork correction: Question 5 on Word Problem Stars changed from two children sharing each bus seat to a safe seat-counting problem (5 rows × 2 seats = 10).
+
+Main corrections include:
+- Moonlight: the Moon reflects sunlight; it does not make its own light.
+- Stars: described as hot, glowing gas, not balls of fire.
+- Rabbits: hay is the main food; carrots are only an occasional treat.
+- Peacock: male train feathers distinguished from the head crest.
+- Black panther: clarified as a melanistic leopard or jaguar, not a separate species.
+- Wolves: howling is communication, not a response to the Moon.
+- Owl: head rotation clarified as up to about 270 degrees.
+- Camel: humps store fat, not water.
+- Tortoise: shell described as part of its skeleton.
+- Sea star: no central brain, but has a nervous system.
+- Shark: teeth replacement described more accurately.
+- Human body: eye, liver, kidneys, lungs, skeleton and other descriptions refined; extra notes clarify retina, liver function, and vitamin D.
+- Wonders: uncertainty around the Hanging Gardens and Lighthouse mirror accounts is made clear.
+- Scientists: contributions of Archimedes, Galileo, Ibn al-Haytham, Jabir ibn Hayyan, Pasteur, Fleming, Bell, Ada Lovelace and others are described more carefully; extra notes distinguish Fleming’s discovery from later drug development.
+
+Math review:
+- Multiplication table 1–10 checked; products are correct.
+- Addition and subtraction color-by-answer keys checked; listed answers match the expressions reviewed.
+- Place-value worksheet uses the tens digit of three-digit numbers; key range matches the worksheet numbers.
+- Fractions worksheet shows equal-part models for the listed fractions.
+- Money worksheet sums were reviewed; it uses cents and is US-style currency notation.
+- Times-table worksheet products fit the stated answer bands.
+- Word-problem answers are 7, 5, 9, 4, 10, and 8; question 5 wording has been made safer without changing its answer.
+
+Important scope note:
+- This stage is an educational-text and selected artwork correction pass, not a formal scientific peer review or a complete browser QA.
+- Some short captions embedded in artwork may still need a separate artwork-level proofread. The new HTML fact boxes and correction notes provide the corrected learning information for the issues identified.
+- Visual review was performed on category contact sheets and the main math, human-body, scientist and wonder worksheets. A full manual inspection of every pixel and every label has not been certified.
+
+Files updated: 116 HTML pages; 25 printable artwork files; corresponding individual downloads and affected category bundle PDFs.
+Missing requested fact-box paths: None
+
+Technical validation after this content pass:
+- HTML pages parsed: 206; parse errors: 0.
+- Local HTML references checked: 11,852; missing local references: 0.
+- PDF files checked: 194; unreadable or empty PDFs: 0.
+- Individual source coloring images present: 180.
+- HTML fact boxes present: 180; fact-box text corrections applied: 116.

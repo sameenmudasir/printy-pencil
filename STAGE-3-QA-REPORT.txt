@@ -1,0 +1,52 @@
+PRINTY PENCIL — STAGE 3 QUALITY ASSURANCE REPORT
+
+QA scope:
+- Static validation of the full Stage 2 website archive.
+- Local asset/link integrity.
+- HTML document structure and metadata presence.
+- Coloring Studio resource inventory.
+- Printable PNG and PDF file integrity.
+- Combined PDF page-count reconciliation.
+- JavaScript syntax checks.
+- Targeted content/visual sampling using page contact sheets and OCR.
+
+Results:
+1. Website structure
+- 206 HTML pages scanned.
+- Every page has exactly one H1.
+- Every page has a meta description.
+- No duplicate HTML IDs were detected.
+- No missing local links, scripts, stylesheets or image references were detected by the local-reference scan.
+
+2. Coloring Studio
+- 180 pages are listed in the embedded Coloring Studio data across 14 topics.
+- All 180 pages have both a studio source image and a thumbnail asset.
+- Corrected the page introduction from the stale count of 169 to 180.
+- Updated the default selected color to match the refreshed brand palette.
+
+3. Printable assets
+- 180 printable PNG files checked; no corrupt raster images detected.
+- 194 PDF files checked; no unreadable or zero-page PDFs detected.
+- All 194 PDFs use A4 page dimensions (approximately 595 × 842 PDF points).
+- All 180 individual printable PDFs are present.
+- The 14 combined topic PDFs were reconciled against the topic page counts; all 14 page counts match.
+
+4. JavaScript and CSS
+- JavaScript syntax checks passed for js/color.js, js/site.js and js/real.js.
+- CSS parser reported no top-level parse errors.
+- Updated theme-color metadata on all 206 HTML pages to match the refreshed brand background.
+
+5. Content spot-check
+- Reviewed contact sheets and OCR samples across alphabet, numbers, shapes, math, human body, scientists and ancient wonders.
+- Noted that the Hanging Gardens page appropriately identifies the historical debate over their location/existence.
+- Noted that the Lighthouse of Alexandria page qualifies the ancient mirror account as uncertain.
+- The Liver page includes a supplementary note clarifying that the organ does more than simply “clean” blood.
+
+Important limitations / launch blockers:
+- Automated browser interaction testing could not be completed in this environment because local browser navigation was blocked by the execution environment. Do not treat the Color Studio, print buttons, downloads, mobile menu, undo/redo, touch drawing or fill-bucket as fully browser-tested.
+- Visual contact sheets and OCR are screening methods, not a complete human proofread of every illustration, label, caption and educational fact.
+- Production hosting, HTTPS, canonical URL responses, sitemap submission, robots.txt behaviour, server headers, live download behaviour, analytics and Core Web Vitals still require checks on the actual hosting environment.
+- No claim is made that the website is ready for public launch solely on the basis of this static QA.
+
+Recommended next action:
+Run a live staging test on the actual hosting account, on Android and desktop browsers, before publishing to the public domain.
