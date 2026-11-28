@@ -5,7 +5,7 @@ var cv=document.getElementById('paint'),li=document.getElementById('lines');
 if(!cv||!li||!Array.isArray(PAGES))return;
 var cx=cv.getContext('2d',{willReadFrequently:true}),lx=li.getContext('2d',{willReadFrequently:true});
 cv.width=li.width=W;cv.height=li.height=H;
-var tool='fill',color='#F47762',size=10,undo=[],redo=[],lineLum=null,drawing=false,last=null,loaded=false,loadToken=0;
+var tool='fill',color='#FF765E',size=10,undo=[],redo=[],lineLum=null,drawing=false,last=null,loaded=false,loadToken=0;
 var MAX_HISTORY=3,BC={},status=document.getElementById('studio-status');
 var INK='#26334D',HOT={fill:'4 28',pencil:'3 29',brush:'4 28',eraser:'16 16'};
 var SVGS={
@@ -58,7 +58,7 @@ function load(id){
   try{
    var d=lx.getImageData(0,0,W,H).data;lineLum=new Uint8Array(N);
    for(var i=0;i<N;i++)lineLum[i]=d[i*4];
-   loaded=true;white();say('Ready! Choose a tool and color your page.','success');sync();
+   loaded=true;white();say('Ready! '+sel.options[sel.selectedIndex].textContent+' — choose a color and start.','success');sync();
   }catch(e){say('This browser could not prepare the coloring page. Please reload or try another browser.','error')}
  };
  img.onerror=function(){if(token!==loadToken)return;loaded=false;say('This coloring page could not be loaded. Check the connection and choose another page.','error')};
@@ -138,16 +138,16 @@ sel.value=start;load(start);
 var tsel=document.getElementById('topicsel'),th=document.getElementById('thumbs');
 PAGES.forEach(function(g){var o=document.createElement('option');o.value=g.k;o.textContent=g.t+' ('+g.p.length+')';tsel.appendChild(o)});
 function thumbs(k){
- th.innerHTML='';var g=PAGES.filter(function(x){return x.k===k})[0];if(!g)return;
+ th.dataset.k=k;th.innerHTML='';var g=PAGES.filter(function(x){return x.k===k})[0];if(!g)return;
  g.p.forEach(function(p){
   var b=document.createElement('button');b.type='button';b.className='th';b.dataset.id=k+'/'+p[0];b.setAttribute('aria-label',p[1]);b.setAttribute('aria-pressed',sel.value===k+'/'+p[0]);
   var im=document.createElement('img');im.src=ROOT+'assets/t/'+k+'/'+p[0]+'.webp';im.alt='';im.loading='lazy';im.width=360;im.height=509;
   var label=document.createElement('span');label.textContent=p[1];b.appendChild(im);b.appendChild(label);
-  b.addEventListener('click',function(){sel.value=b.dataset.id;sel.dispatchEvent(new Event('change'))});th.appendChild(b);
+  b.addEventListener('click',function(){sel.value=b.dataset.id;sel.dispatchEvent(new Event('change'));document.getElementById('page-picker').open=false});th.appendChild(b);
  });
 }
 tsel.value=start.split('/')[0];thumbs(tsel.value);
-tsel.addEventListener('change',function(){thumbs(tsel.value)});
+tsel.addEventListener('change',function(){thumbs(tsel.value);document.getElementById('page-picker').open=true});
 sel.addEventListener('change',function(){
  load(sel.value);history.replaceState(null,'','?p='+sel.value);tsel.value=sel.value.split('/')[0];
  if(th.dataset.k!==tsel.value)thumbs(tsel.value);th.dataset.k=tsel.value;

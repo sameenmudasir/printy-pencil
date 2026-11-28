@@ -505,3 +505,13 @@ h3{line-height:1.16}
 
 /* Accessible text for controls and canvas instructions */
 .sr-only{position:absolute!important;width:1px!important;height:1px!important;padding:0!important;margin:-1px!important;overflow:hidden!important;clip:rect(0,0,0,0)!important;white-space:nowrap!important;border:0!important}
+
+/* Stage 5 correction pass */
+:root{--brand-burgundy:#963E55;--brand-navy:#24324A}
+.heading-accent,.brand-name i{color:var(--brand-burgundy)}
+.footer .brand-name i{color:#F5A6B8}.footer .brand-name b{color:white}
+.btn-burgundy,.nav .btn-burgundy{background:#963E55;color:#fff;border-color:#963E55}.btn-burgundy:hover{background:#763044;color:#fff}
+.phero{padding:clamp(1.2rem,3vw,2.4rem) 0}.phero .peek .sheet{width:clamp(115px,15vw,205px)}
+.studio{grid-template-columns:minmax(300px,350px) minmax(0,1fr);gap:1.5rem}.studio-workspace{min-width:0}.studio-status{margin:0 0 .7rem}.stage{max-width:min(100%,680px);width:100%;margin:0 auto}.tools{position:static;min-width:0}.tool-row{grid-template-columns:repeat(4,minmax(0,1fr))}.sw{min-height:36px}.swatches{gap:.5rem}.page-picker{margin:.7rem 0}.page-picker summary{cursor:pointer;font-weight:bold;padding:.6rem 0}.thumbs{max-height:210px}.studio .acts .btn{min-height:44px}
+@media(max-width:760px){.studio{grid-template-columns:1fr;gap:1rem}.tools{padding:.8rem}.stage{max-width:100%}.swatches{grid-template-columns:repeat(6,minmax(0,1fr))}.phero .peek{display:none}}
+@media(min-width:761px) and (max-width:900px){.studio{grid-template-columns:290px minmax(0,1fr)}}
