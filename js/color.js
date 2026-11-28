@@ -6,7 +6,7 @@ if(!cv||!li||!Array.isArray(PAGES))return;
 var cx=cv.getContext('2d',{willReadFrequently:true}),lx=li.getContext('2d',{willReadFrequently:true});
 cv.width=li.width=W;cv.height=li.height=H;
 var tool='fill',color='#FF765E',size=10,undo=[],redo=[],lineLum=null,drawing=false,last=null,loaded=false,loadToken=0;
-var MAX_HISTORY=3,BC={},status=document.getElementById('studio-status');
+var BC={},status=document.getElementById('studio-status');
 var INK='#26334D',HOT={fill:'4 28',pencil:'3 29',brush:'4 28',eraser:'16 16'};
 var SVGS={
  pencil:function(c){return '<path d="M5 21l6 6 16-16-6-6z" fill="'+c+'"/><path d="M3 29l2-8 6 6z" fill="#FFE3D2"/><path d="M21 5l6 6 4-4-6-6z" fill="#FF8CC6"/><path d="M3 29l1.2-4.8 3.6 3.6z" fill="'+INK+'" stroke="none"/>'},
@@ -75,6 +75,11 @@ function dil(src,r){
 function barrier(r){
  if(BC[r])return BC[r];
  var b=new Uint8Array(N);for(var i=0;i<N;i++)b[i]=lineLum[i]<150?1:0;
+ // Close tiny discontinuities in the fill-only mask; original line art stays unchanged.
+ var expanded=dil(b,2),inv=new Uint8Array(N);
+ for(var j=0;j<N;j++)inv[j]=1-expanded[j];
+ var er=dil(inv,2);
+ for(var j=0;j<N;j++)b[j]=b[j]||!er[j]?1:0;
  return BC[r]=r?dil(b,r):b;
 }
 /* Queue-based flood fill: each pixel is enqueued at most once, avoiding a huge JS array of coordinate pairs. */
@@ -123,9 +128,10 @@ function fill(x,y){
  for(var k=0;k<N;k++)if(mask[k]){var q=k*4;data[q]=c[0];data[q+1]=c[1];data[q+2]=c[2];data[q+3]=255}
  cx.putImageData(img,0,0);
 }
-function snap(){
- try{undo.push(cx.getImageData(0,0,W,H));if(undo.length>MAX_HISTORY)undo.shift();redo=[];sync()}
- catch(e){say('Your device is low on memory. Try a smaller number of undo steps.','error')}
+function record(a){undo.push(a);redo=[];sync()}
+function replay(){
+ var t=tool,c=color,z=size;white();
+ try{undo.forEach(function(a){if(a.kind==='clear'){white();return}tool=a.tool;color=a.color;size=a.size;if(a.kind==='fill'){fill(a.x,a.y);return}for(var i=0;i<a.points.length;i++)stroke(a.points[Math.max(0,i-1)],a.points[i])})}finally{tool=t;color=c;size=z;sync()}
 }
 function stroke(a,b){
  cx.lineCap=cx.lineJoin='round';cx.strokeStyle=tool==='eraser'?'#fff':color;
@@ -155,10 +161,10 @@ sel.addEventListener('change',function(){
 });
 cv.addEventListener('pointerdown',function(e){
  e.preventDefault();if(!loaded)return;var p=pos(e);
- if(tool==='fill'){var px=Math.max(0,Math.min(W-1,Math.floor(p[0]))),py=Math.max(0,Math.min(H-1,Math.floor(p[1])));if(!barrier(0)[py*W+px]){snap();fill(px,py)}return}
- snap();drawing=true;last=p;cv.setPointerCapture(e.pointerId);stroke(p,p);
+ if(tool==='fill'){var px=Math.max(0,Math.min(W-1,Math.floor(p[0]))),py=Math.max(0,Math.min(H-1,Math.floor(p[1])));if(!barrier(0)[py*W+px]){record({kind:"fill",tool:tool,color:color,size:size,x:px,y:py});fill(px,py)}return}
+ record({kind:"stroke",tool:tool,color:color,size:size,points:[p]});drawing=true;last=p;cv.setPointerCapture(e.pointerId);stroke(p,p);
 });
-cv.addEventListener('pointermove',function(e){if(!drawing)return;var p=pos(e);stroke(last,p);last=p});
+cv.addEventListener('pointermove',function(e){if(!drawing)return;var p=pos(e);stroke(last,p);if(undo.length)undo[undo.length-1].points.push(p);last=p});
 ['pointerup','pointercancel','lostpointercapture'].forEach(function(n){cv.addEventListener(n,function(){drawing=false})});
 document.querySelectorAll('.tb').forEach(function(b){
  b.addEventListener('click',function(){tool=b.dataset.tool;setCursor();document.querySelectorAll('.tb').forEach(function(x){x.setAttribute('aria-pressed',String(x===b))})});
@@ -173,13 +179,13 @@ document.getElementById('custom').addEventListener('input',function(e){color=e.t
 document.getElementById('size').addEventListener('input',function(e){size=+e.target.value});
 document.getElementById('undo').addEventListener('click',function(){
  if(!undo.length)return;
- try{redo.push(cx.getImageData(0,0,W,H));if(redo.length>MAX_HISTORY)redo.shift();cx.putImageData(undo.pop(),0,0);sync()}catch(e){say('Undo is unavailable because this device is low on memory.','error')}
+ drawing=false;redo.push(undo.pop());replay()
 });
 document.getElementById('redo').addEventListener('click',function(){
  if(!redo.length)return;
- try{undo.push(cx.getImageData(0,0,W,H));if(undo.length>MAX_HISTORY)undo.shift();cx.putImageData(redo.pop(),0,0);sync()}catch(e){say('Redo is unavailable because this device is low on memory.','error')}
+ drawing=false;undo.push(redo.pop());replay()
 });
-document.getElementById('clear').addEventListener('click',function(){if(!loaded)return;snap();white()});
+document.getElementById('clear').addEventListener('click',function(){if(!loaded)return;record({kind:"clear"});white()});
 document.getElementById('save').addEventListener('click',function(){
  if(!loaded)return;
  var o=document.createElement('canvas');o.width=W;o.height=H;var c=o.getContext('2d');c.drawImage(cv,0,0);c.globalCompositeOperation='multiply';c.drawImage(li,0,0);

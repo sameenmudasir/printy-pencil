@@ -515,3 +515,13 @@ h3{line-height:1.16}
 .studio{grid-template-columns:minmax(300px,350px) minmax(0,1fr);gap:1.5rem}.studio-workspace{min-width:0}.studio-status{margin:0 0 .7rem}.stage{max-width:min(100%,680px);width:100%;margin:0 auto}.tools{position:static;min-width:0}.tool-row{grid-template-columns:repeat(4,minmax(0,1fr))}.sw{min-height:36px}.swatches{gap:.5rem}.page-picker{margin:.7rem 0}.page-picker summary{cursor:pointer;font-weight:bold;padding:.6rem 0}.thumbs{max-height:210px}.studio .acts .btn{min-height:44px}
 @media(max-width:760px){.studio{grid-template-columns:1fr;gap:1rem}.tools{padding:.8rem}.stage{max-width:100%}.swatches{grid-template-columns:repeat(6,minmax(0,1fr))}.phero .peek{display:none}}
 @media(min-width:761px) and (max-width:900px){.studio{grid-template-columns:290px minmax(0,1fr)}}
+
+/* Stage 6: restore Stage 4 coral identity */
+:root{--brand-coral:#E86F5B;--brand-navy:#24324A}
+.heading-accent,.brand-name i,.hero-highlight{color:var(--brand-coral)!important}
+.footer .brand-name i{color:#F7A08C!important}.footer .brand-name b{color:#fff!important}
+.btn-burgundy,.nav .btn-burgundy{background:#B84736!important;color:#fff!important;border-color:#B84736!important}.btn-burgundy:hover{background:#963728!important}
+.btn-burgundy svg{color:#fff;stroke:currentColor}
+
+/* Stage 6 final identity */
+.brand-mark{filter:none!important;} .logo:hover .brand-mark{transform:none;}

@@ -1,0 +1,3 @@
+Stage 6: coral brand restored from Stage 4; darker coral CTA for white text; scientist previews monochrome; monkey and shark online line repairs; action-based undo/redo without fixed limit. Print PDF originals retained. Logo unchanged pending approval. Browser interaction and all-page leakage testing not completed. Long action histories may replay slowly.
+
+Final revision: replaced 412 inline logo marks and favicon with navy/coral book-pencil vector. Audited all 180 online line-art assets using connected components at canvas resolution; added 5x5 morphological gap closing to fill mask only. Audit does not establish semantic correctness of every region or fix all large gaps. Browser interaction testing not performed.
